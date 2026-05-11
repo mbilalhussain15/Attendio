@@ -1,0 +1,8 @@
+# Environment variables
+.env
+
+# Service credentials
+service-account.json
+
+# Virtual environment
+/venv
